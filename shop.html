@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop - NovaCart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        Free Delivery on Orders Above Rs. 5,000
+    </div>
+
+    <header class="header">
+        <div class="logo">NovaCart</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="shop-heading">
+            <h1>Explore Our Products</h1>
+            <p>Discover quality gadgets and technology accessories.</p>
+        </section>
+
+        
+<section class="products-section">
+
+    <div class="shop-filters">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search products..."
+        >
+
+        
+<select id="category-filter">
+
+    <option value="all">All Categories</option>
+
+    <optgroup label="Tech & Gadgets">
+        <option value="headphones">Headphones</option>
+        <option value="smartwatches">Smart Watches</option>
+        <option value="keyboards">Keyboards</option>
+        <option value="speakers">Speakers</option>
+        <option value="accessories">Accessories</option>
+    </optgroup>
+
+    <optgroup label="Women's Collection">
+        <option value="bags">Bags & Handbags</option>
+        <option value="jewellery">Jewellery</option>
+        <option value="makeup">Makeup & Beauty</option>
+        <option value="coats">Women's Coats</option>
+    </optgroup>
+
+</select>
+
+
+    </div>
+
+    <div id="shop-products" class="product-container">
+    </div>
+
+    <p id="no-products" style="display: none;">
+        No products found.
+    </p>
+
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 NovaCart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

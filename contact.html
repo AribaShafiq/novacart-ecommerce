@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NovaCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        Free Delivery on Orders Above Rs. 5,000
+    </div>
+
+    <header class="header">
+        <h2 class="logo">NovaCart</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <h1>Contact Us</h1>
+        <p>Have a question? We'd love to hear from you.</p>
+
+        <form action="https://formspree.io/f/meaklkjg" method="POST">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name"
+                placeholder="Enter your name" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+
+    <label for="subject">How Can We Help You?</label>
+
+    <select id="subject" name="subject" required>
+        <option value="" disabled selected>Select Your Inquiry</option>
+        <option value="Product Information">Product Information</option>
+        <option value="Order Inquiry">Order Inquiry</option>
+        <option value="Delivery Information">Delivery Information</option>
+        <option value="Return and Exchange">Return & Exchange</option>
+        <option value="Payment Issue">Payment Issue</option>
+        <option value="Other">Other</option>
+    </select>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message"
+                placeholder="Write your message here" rows="6" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 NovaCart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
